@@ -22,6 +22,7 @@ build_lib(
     model/steady-state-random-waypoint-mobility-model.cc
     model/waypoint-mobility-model.cc
     model/waypoint.cc
+    model/anchored-ss-gauss-markov-mobility-model.cc
   HEADER_FILES
     helper/group-mobility-helper.h
     helper/mobility-helper.h
@@ -44,6 +45,7 @@ build_lib(
     model/steady-state-random-waypoint-mobility-model.h
     model/waypoint-mobility-model.h
     model/waypoint.h
+    model/anchored-ss-gauss-markov-mobility-model.h
   LIBRARIES_TO_LINK ${libantenna}
                     ${libnetwork}
   TEST_SOURCES

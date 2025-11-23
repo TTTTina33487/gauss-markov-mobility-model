@@ -13,7 +13,7 @@
 #include "ns3/mobility-module.h"
 #include "ns3/network-module.h"
 #include "ns3/point-to-point-module.h"
-// #include "ns3/config-store.h"
+#include "ns3/config-store.h"
 
 using namespace ns3;
 
@@ -98,7 +98,7 @@ main(int argc, char* argv[])
     // LogComponentEnable ("A3RsrpHandoverAlgorithm", logLevel);
 
     uint16_t numberOfUes = 1;
-    uint16_t numberOfEnbs = 2;
+    uint16_t numberOfEnbs = 4;
     uint16_t numBearersPerUe = 0;
     double distance = 500.0;                                        // m
     double yForUe = 500.0;                                          // m
@@ -321,3 +321,4 @@ main(int argc, char* argv[])
     Simulator::Destroy();
     return 0;
 }
+
